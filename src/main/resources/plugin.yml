@@ -1,0 +1,27 @@
+name: KasaPlugin
+version: '1.0.0'
+main: com.kasa.plugin.KasaPlugin
+api-version: '1.21'
+author: Claude
+description: Menuden yonetilen, animasyonlu kasa (crate) sistemi.
+
+commands:
+  kasa:
+    description: Kasa yonetim komutu
+    usage: /kasa <oluştur|ayarla|ver|sil|listele|anahtar>
+    permission: kasa.komut
+    permission-message: "§cBu komutu kullanma yetkin yok."
+
+permissions:
+  kasa.komut:
+    description: Kasa komutunu kullanabilir
+    default: op
+  kasa.yonet:
+    description: Kasa olusturma/duzenleme/silme yetkisi
+    default: op
+  kasa.anahtarver:
+    description: Anahtar dagitma yetkisi
+    default: op
+  kasa.ac:
+    description: Kasa acma yetkisi
+    default: true

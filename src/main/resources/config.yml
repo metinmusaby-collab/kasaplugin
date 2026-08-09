@@ -1,0 +1,10 @@
+# Kasa Plugin Ayarları
+
+# Kasa açılış animasyonu süresi (tick, 20 tick = 1 saniye)
+animasyon-suresi: 30
+
+# Varsayılan animasyon tipi: ALEV, YILDIZ, PATLAMA, NORMAL
+varsayilan-animasyon: ALEV
+
+# Kasa açıldığında eşyayı direkt envantere mi versin yoksa yere mi düşürsün
+odul-envantere-eklensin: true
